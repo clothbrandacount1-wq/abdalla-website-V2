@@ -1,0 +1,252 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "education": "Education",
+    "legal": "Legal Services",
+    "contact": "Contact",
+    "downloadCV": "Download CV",
+    "switchLang": "العربية"
+  },
+  "home": {
+    "heroName": "Abdullah Abaker Muhammad Khammis",
+    "heroTitle": "Distinguished Sudanese Government Administrator, Legal Expert & Humanitarian Professional",
+    "heroSubtitle": "Over 30 years of dedicated public service, governance, and humanitarian leadership",
+    "learnMore": "Learn More",
+    "contactUs": "Get in Touch",
+    "sectionTitle": "Explore",
+    "aboutCard": "Biography & Mission",
+    "aboutCardDesc": "Learn about my life, philosophy, and decades of public service",
+    "expCard": "Professional Experience",
+    "expCardDesc": "A comprehensive record of leadership positions across Darfur and Sudan",
+    "eduCard": "Education & Qualifications",
+    "eduCardDesc": "Academic degrees, professional training, and international certifications",
+    "legalCard": "Legal Services",
+    "legalCardDesc": "Expertise in law, arbitration, and dispute resolution — ready to consult",
+    "stats": {
+      "years": "30+",
+      "yearsLabel": "Years of Service",
+      "positions": "8+",
+      "positionsLabel": "Leadership Positions",
+      "degrees": "3",
+      "degreesLabel": "Academic Degrees"
+    }
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "A Life of Service",
+    "intro": "Mr. Abdullah Abaker Muhammad Khammis is a distinguished Sudanese professional whose career spans over three decades of public service, governance, and humanitarian work. Born on January 1, 1964, he has dedicated his life to building the administrative and legal foundations of Darfur and Sudan.",
+    "mission": "His mission has always been to strengthen governance, uphold the rule of law, and serve the people — particularly those in the remote and conflict-affected regions of western Sudan. From his earliest days in public administration to his senior roles as Secretary General and Executive Director, Mr. Khammis has demonstrated an unwavering commitment to transparency, equity, and effective public leadership.",
+    "legal": "In recent years, he has expanded his professional reach into the legal arena, earning his Certificate of Legal Profession in 2022. He now practices as a lawyer and arbitrator, bringing his deep understanding of governance and public affairs to bear on complex legal and dispute-resolution challenges.",
+    "philosophyTitle": "Philosophy & Mission",
+    "philosophy": [
+      "Governance is the backbone of progress. Strong institutions, built on transparency and accountability, are the foundation upon which communities thrive.",
+      "The rule of law must serve the people — especially the vulnerable and the marginalized. Justice is not a privilege; it is a right.",
+      "Leadership is earned through service. True leadership means being on the ground, understanding the needs of communities, and working tirelessly to address them."
+    ],
+    "timelineTitle": "Career Milestones",
+    "timeline": [
+      {
+        "year": "1993",
+        "title": "Public Administration Diploma",
+        "desc": "Completed at Atbara Artillery Institute — the beginning of a public service career"
+      },
+      {
+        "year": "1997",
+        "title": "Bachelor of Law",
+        "desc": "Graduated from the International University of Africa, laying the academic foundation for a future in law and governance"
+      },
+      {
+        "year": "2007",
+        "title": "Secretary General — Greater West Darfur",
+        "desc": "Appointed to lead the administrative operations of Greater West Darfur, overseeing governance across multiple localities"
+      },
+      {
+        "year": "2008",
+        "title": "Higher Diploma in Public Law",
+        "desc": "Earned from the University of Juba, deepening expertise in the legal frameworks governing public institutions"
+      },
+      {
+        "year": "2010",
+        "title": "Chairman — Selection Committee, West Darfur",
+        "desc": "Led the selection and evaluation of public service candidates, ensuring merit-based appointments"
+      },
+      {
+        "year": "2012",
+        "title": "Secretary General — Central Darfur",
+        "desc": "Assumed governance leadership in Central Darfur, navigating complex political and humanitarian dynamics"
+      },
+      {
+        "year": "2022",
+        "title": "Certificate of Legal Profession",
+        "desc": "Obtained formal legal credentials, opening a new chapter as a practicing lawyer and arbitrator"
+      },
+      {
+        "year": "2022",
+        "title": "Executive Director — Federal Humanitarian Aid Commission",
+        "desc": "Appointed to lead humanitarian aid coordination at the federal level, drawing on decades of on-the-ground experience in Darfur"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "A Record of Leadership",
+    "intro": "Over more than 30 years, Mr. Khammis has held a succession of increasingly senior positions in government administration and humanitarian affairs across Sudan and Darfur.",
+    "positions": [
+      {
+        "title": "Executive Director",
+        "org": "Federal Humanitarian Aid Commission",
+        "period": "2022–2023",
+        "desc": "Led federal-level coordination of humanitarian aid, managing relationships with international agencies and overseeing resource distribution across conflict-affected regions"
+      },
+      {
+        "title": "Secretary General",
+        "org": "Government of Central Darfur",
+        "period": "2012–2015",
+        "desc": "Served as the principal administrative authority for Central Darfur, overseeing governance, budgeting, and inter-agency coordination during a period of significant political transition"
+      },
+      {
+        "title": "Chairman",
+        "org": "Selection Committee for Public Service — West Darfur",
+        "period": "2010–2012",
+        "desc": "Chaired the committee responsible for vetting and selecting public service candidates, ensuring fair and merit-based appointments across West Darfur"
+      },
+      {
+        "title": "Secretary General",
+        "org": "Government of Greater West Darfur",
+        "period": "2007–2010",
+        "desc": "Held overall administrative responsibility for the greater West Darfur region, coordinating across multiple localities and departments"
+      },
+      {
+        "title": "Executive Director",
+        "org": "Greater Jebel Marra Locality",
+        "period": "—",
+        "desc": "Directed local governance and service delivery in the Jebel Marra area, one of the culturally and historically significant regions of Darfur"
+      },
+      {
+        "title": "Executive Director",
+        "org": "Wadi Saleh Locality",
+        "period": "—",
+        "desc": "Oversaw administrative and development operations in Wadi Saleh, managing public services and local infrastructure projects"
+      },
+      {
+        "title": "Executive Director",
+        "org": "El Geneina Locality",
+        "period": "—",
+        "desc": "Led governance efforts in El Geneina, the capital of West Darfur, during a period of significant administrative and humanitarian challenge"
+      },
+      {
+        "title": "Executive Director",
+        "org": "Office of the Governor of West Darfur",
+        "period": "—",
+        "desc": "Served at the highest level of West Darfur's provincial administration, supporting the Governor in policy decisions and regional governance"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education & Qualifications",
+    "subtitle": "Academic Excellence & Professional Development",
+    "degreesTitle": "Academic Degrees",
+    "degrees": [
+      {
+        "degree": "Bachelor of Law",
+        "institution": "International University of Africa",
+        "year": "1997"
+      },
+      {
+        "degree": "Higher Diploma in Public Law",
+        "institution": "University of Juba",
+        "year": "2008"
+      },
+      {
+        "degree": "Certificate of Legal Profession",
+        "institution": "—",
+        "year": "2022"
+      }
+    ],
+    "trainingTitle": "Professional Training",
+    "training": [
+      "Strategic Management — Cairo University",
+      "Seven Habits of Effective Leadership — Republic of Mauritius",
+      "Public Administration Diploma — Atbara Artillery Institute (1993)",
+      "Crisis Management Course",
+      "Time Management Course",
+      "Training of Trainers (TOT)",
+      "Electoral Process Management",
+      "Arbitration and Conciliation"
+    ],
+    "conferencesTitle": "International Conferences & Workshops",
+    "conferences": [
+      "Federal Governance Evaluation Conference",
+      "Local Government Experience Conference",
+      "Sustainable Development Workshop — Malaysia"
+    ]
+  },
+  "legal": {
+    "title": "Legal Services",
+    "subtitle": "Expertise You Can Trust",
+    "overview": "With over 30 years in public governance and a formal legal qualification earned in 2022, Mr. Khammis brings a rare combination of deep institutional knowledge and legal expertise to every engagement. He is licensed to practice law and is available for consultation, representation, and arbitration.",
+    "arbitrationTitle": "Arbitration Services",
+    "arbitrationDesc": "Mr. Khammis is an experienced arbitrator and mediator, specializing in the resolution of disputes arising from public contracts, governmental matters, and cross-jurisdictional conflicts. His approach is structured, impartial, and oriented toward fair, lasting outcomes.",
+    "practiceTitle": "Areas of Practice",
+    "practice": [
+      "Public Administration Law",
+      "Government Contract Disputes",
+      "Arbitration & Mediation",
+      "Electoral & Governance Law",
+      "Humanitarian & International Law",
+      "Dispute Resolution & Conciliation"
+    ],
+    "credentialsTitle": "Professional Credentials",
+    "credentials": [
+      "Bachelor of Law — International University of Africa (1997)",
+      "Higher Diploma in Public Law — University of Juba (2008)",
+      "Certificate of Legal Profession (2022)",
+      "Training in Arbitration and Conciliation"
+    ],
+    "inquiryTitle": "Consultation Inquiry",
+    "inquiryDesc": "Interested in a consultation? Fill out the form below and we will be in touch.",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Inquiry",
+      "success": "Thank you! Your inquiry has been received and we will get back to you shortly.",
+      "error": "Something went wrong. Please try again or contact us directly."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch",
+    "intro": "Whether you have a professional inquiry, a legal consultation request, or simply want to connect — we welcome your message.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you for your message! We will be in touch shortly.",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "emailLabel": "Email",
+      "email": "jokejoke72@gmail.com",
+      "locationLabel": "Location",
+      "location": "Sudan"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Abdullah Abaker Muhammad Khammis. All rights reserved.",
+    "tagline": "Governance · Law · Service"
+  },
+  "cv": {
+    "title": "Download CV",
+    "enLabel": "English CV (PDF)",
+    "arLabel": "Arabic CV (PDF)",
+    "comingSoon": "CV files will be available soon."
+  }
+}
